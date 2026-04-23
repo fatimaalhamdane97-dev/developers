@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir ="rtl" >
+<head>
+    <meta charset="UTF-8">
+    <title>Sanaz_Cosmetic</title>
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background:#fdf7fa;
+        direction: rtl;
+    }
+    header{
+        background: linear-gradient(135deg,#f8cdda,#cce7f6);
+        text-align:center;
+        padding:30px;
+    }
+    header h1{margin:0;color:#333;}
+    header p{color:#555;}
+
+    .products{
+        display:grid;
+        grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+        gap:20px;
+        padding:25px;
+    }
+    .card{
+        background:white;
+        border-radius:15px;
+        padding:15px;
+        text-align:center;
+        box-shadow:0 6px 15px rgba(0,0,0,0.08);
+    }
+    .card img{
+        width:100%;
+        height:180px;
+        object-fit:cover;
+        border-radius:12px;
+    }
+    .card h3{
+        font-size:14px;
+        margin:10px 0;
+        color:#444;
+    }
+    .price{
+        color:#e07a9b;
+        font-weight:bold;
+    }
+    footer{
+        background:#cce7f6;
+        text-align:center;
+        padding:12px;
+        color:#333;
+    }
+        input[type="text"] {
+    width: 300px;   /* العرض */
+    height: 30px;   /* الطول */
+    font-size: 18px; /* حجم الخط داخل المربع */
+}
+    input[type="text"] {
+    display: block;
+    margin: 0 auto; /* يخلي المربع بالوسط */
+    }
+    button{
+    padding: 10px 20px;
+    font-size: 16px;
+    position: absolute;
+    top: 20px;
+    right: 1300px;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sanaz_Cosmetic</h1>
+    <button onclick="logout()">تسجيل خروج</button>
+
+<script>
+
+</script>
+
+    <p>منتجات العناية بالبشرة</p>
+</header>
+<input type="text" id="search" placeholder="ابحث عن منتج...">
+
+<div class="products">
+    
+
+<div class="card"><img src="https://www.ballagrio.com/cdn/shop/files/beauty-of-joseon-revive-under-eye-patch-ginseng-retinal-60ea-10.jpg?v=1761209186"><h3>Revive Under Eye Patch: Ginseng + Retinal</h3><p class="price">22,000 IQD</p></div>
+<div class="card"><img src="4044.jpg"><h3>Ginseng Essence Water</h3><p class="price">25,000 IQD</p></div>
+<div class="card"><img src="DTFS_LN110_Thumbnail_1_6cdab723-efa7-4de0-b512-d80d75881614 (1).webp"><h3>Daily Tinted Fluid Sunscreen</h3><p class="price">30,000 IQD</p></div>
+<div class="card"><img src="DTFS_DN310_Thumbnail_1_4ca55185-828c-4b54-9ce2-458a0f3eab9d.webp"><h3>Daily Tinted Fluid Sunscreen DN310</h3><p class="price">32,000 IQD</p></div>
+<div class="card"><img src="666666FFF.webp"><h3>Daily Tinted Fluid Sunscreen MP200</h3><p class="price">32,000 IQD</p></div>
+<div class="card"><img src="DTFS_DN350_Thumbnail_1_8544e00e-3ba3-4f76-b3ea-94fb72d36407.webp"><h3>Daily Tinted Fluid Sunscreen DN350</h3><p class="price">32,000 IQD</p></div>
+<div class="card"><img src="FFFFFF.webp"><h3>Vitamin C Face Serum | Vitamin C & Hyaluronic Acid (30ml)</h3><p class="price">32,000 IQD</p></div>
+<div class="card"><img src="PPPPP5.webp"><h3>Red Bean Water Gel</h3><p class="price">24,000 IQD</p></div>
+<div class="card"><img src="71kTiwQf+dL._SL1500_.jpg"><h3>Calming Serum Green Tea + Panthenol</h3><p class="price">26,000 IQD</p></div>
+<div class="card"><img src="715vN-rHEHL._AC_UF1000,1000_QL80_.jpg"><h3>Green Plum Refreshing Toner</h3><p class="price">23,000 IQD</p></div>
+<div class="card"><img src="427338204_369641046013754_8986199771977462184_n-kopie.webp"><h3>Dynasty Cream 100ml</h3><p class="price">35,000 IQD</p></div>
+<div class="card"><img src="1_e0581006-8938-4144-8065-1c2ffa402e25.webp"><h3>Day Dew Sunscreen</h3><p class="price">28,000 IQD</p></div>
+<div class="card"><img src="beauty-of-joseon-apricot-blossom-peeling-gel-100mlbeauty-of-joseon-874167.webp"><h3>Apricot Blossom Peeling Gel</h3><p class="price">21,000 IQD</p></div>
+<div class="card"><img src="Unnamed-Product-rand-1376-6980-12536098.avif"><h3>Radiance Cleansing Balm</h3><p class="price">29,000 IQD</p></div>
+<div class="card"><img src="beauty-of-joseon-relief-sun-aqua-fresh-sunscreen-review-swatches.jpeg"><h3>Relief Sun Aqua-fresh</h3><p class="price">27,000 IQD</p></div>
+<div class="card"><img src="41QWsFPtGGL._AC_SY350_.jpg"><h3>Glow Serum</h3><p class="price">26,000 IQD</p></div>
+<div class="card"><img src="6312.webp"><h3>Glow Replenishing Rice Milk</h3><p class="price">24,000 IQD</p></div>
+<div class="card"><img src="71B3E33Z2mL._AC_UF350,350_QL80_.jpg"><h3>Green Plum Refreshing Cleanser Jumbo</h3><p class="price">31,000 IQD</p></div>
+<div class="card"><img src="7787.jpg"><h3>Light On Serum Centella + Vita C</h3><p class="price">28,000 IQD</p></div>
+<div class="card"><img src="11211.webp"><h3>Glow Deep Serum Jumbo</h3><p class="price">34,000 IQD</p></div>
+<div class="card"><img src="555565.webp"><h3>Red Bean Refreshing Pore Mask</h3><p class="price">23,000 IQD</p></div>
+<div class="card"><img src="mary-may-tranexamic-acid-glutathione-eye-cream_8809670681159_DarBeauty.webp"><h3>Mary & May Eye Cream</h3><p class="price">27,000 IQD</p></div>
+<div class="card"><img src="999999K.webp"><h3>Mary & May 6 Peptide Complex Serum</h3><p class="price">29,000 IQD</p></div>
+<div class="card"><img src="888888J.webp"><h3>COSRX Snail 96 Mucin Essence</h3><p class="price">33,000 IQD</p></div>
+<div class="card"><img src="Anua-10-Niacinamide-4-Tranexamic-Acid-Serum-30ml-1.webp"><h3>Anua Niacinamide + Tranexamic Acid</h3><p class="price">30,000 IQD</p></div>
+<div class="card"><img src="MEDICUBE-PDRN-Booster-Gel-Medicube-JOLIE_S-201526064.webp"><h3>MEDICUBE PDRN Booster Gel</h3><p class="price">38,000 IQD</p></div>
+<div class="card"><img src="ba-thumb-06.webp"><h3>Eqqual Berry Bakuchiol Serum</h3><p class="price">28,000 IQD</p></div>
+<div class="card"><img src="33333HJ.jpeg"><h3>numbuzin No.9 Essence</h3><p class="price">31,000 IQD</p></div>
+<div class="card"><img src="RM_SHA.webp"><h3>Rosemary Mint Strengthening Hair Conditioner</h3><p class="price">20,000 IQD</p></div>
+<div class="card"><img src="888888gggg.webp"><h3>B12 Face Cream – Renewed Hydration and Natural Glow</h3><p class="price">15,000 IQD</p></div>
+
+</div>
+
+<footer>
+<p>© 2025 Sanaz_Cosmetic</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
